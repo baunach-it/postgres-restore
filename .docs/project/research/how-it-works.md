@@ -1,7 +1,7 @@
 ---
-type: concept
-repo: postgres-restore
-status: active
+type: research
+title: Funktionsweise von postgres-restore
+updated: 2026-12-10
 tags: [psql, gzip, s3, restore, wal-g, libsodium]
 ---
 
@@ -98,8 +98,8 @@ Rollback bei SQL-Fehler, Altbestand mit fehlender Owner-Rolle (strikt scheitert,
 
 ## Bezug
 
-- Workspace-Vault: `concepts/docker/postgres/env-var-konventionen.md`,
-  `concepts/docker/postgres/pg-dump-vs-wal-g.md`,
-  `decisions/docker/postgres/2026-12-10-backup-verschluesselung-mit-libsodium.md`
+- Workspace: `../../../../../.docs/project/research/docker/postgres/env-var-conventions.md`,
+  `../../../../../.docs/project/research/docker/postgres/pg-dump-vs-wal-g.md`,
+  `../../../../../.docs/project/decisions/docker/postgres/2026-12-10-backup-encryption-with-libsodium.md`
 - Schwesterimage: `postgres-backup` (erzeugt die `.sql.gz` Dateien)
-- Doku-Output: `docs/src/content/docs/projekte/docker-images/Postgres-Restore/uebersicht.md`
+- Doku-Output: `../../../../../docs/src/content/docs/projekte/docker-images/Postgres-Restore/uebersicht.md`
